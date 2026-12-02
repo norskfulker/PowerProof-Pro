@@ -5,7 +5,7 @@ export const en = {
   nav: {
     primary: 'Primary',
     home: 'yoonic — home',
-    talk: 'Let’s Talk',
+    talk: 'Schedule a Call',
     openMenu: 'Open menu',
     closeMenu: 'Close menu',
     language: 'Language',
@@ -15,20 +15,16 @@ export const en = {
   },
   hero: {
     lines: ['Your business', 'needs experts.', 'Not another AI.'],
-    lead: 'We bring the right people, technology, and automation together so your business moves faster, operates smarter, and scales with confidence.',
+    lead: 'The right people, technology and automation — measured by results, not promises.',
     secondary: 'See what we do',
   },
   about: {
     srTitle: 'About yoonic',
-    lead: [
-      'AI doesn’t automatically solve business problems. Without understanding and expertise, it creates bigger ones.',
-      'Businesses need people who know what they’re doing, which tools to use, and how to execute with precision.',
-      'That’s what yoonic brings.',
-    ],
+    lead: ['AI alone doesn’t fix business problems.', 'Execution does.', 'We scope it, staff it, ship it and measure it.'],
     principles: [
-      { title: 'Understand first', body: 'Your goals, constraints, and where time and money are actually being lost — before any tool is chosen.' },
-      { title: 'The right people', body: 'Experienced professionals matched to the problem, not a generic resource pulled off a bench.' },
-      { title: 'Execution you can see', body: 'Clear ownership, regular check-ins, and progress you can measure from week one.' },
+      { title: 'Scope before tools', body: 'We find where time and money are lost first.' },
+      { title: 'Matched experts', body: 'People chosen for your problem.' },
+      { title: 'Measured progress', body: 'Weekly check-ins and visible results from week one.' },
     ],
   },
   included: 'What’s included',
@@ -36,8 +32,7 @@ export const en = {
     taas: {
       title: 'Tech as a Service',
       cta: 'Discuss your technology',
-      headline: 'Your technology team, without building one from scratch.',
-      description: 'Experienced technical professionals who build, maintain, and scale your technology — from first release to long-term upkeep.',
+      description: 'Build, run and scale your product without hiring a tech team.',
       capabilities: [
         'Product and software engineering',
         'Cloud infrastructure and deployment',
@@ -48,8 +43,7 @@ export const en = {
     staff: {
       title: 'Hire Staff',
       cta: 'Find the right people',
-      headline: 'The right people. Without the hiring headache.',
-      description: 'Qualified professionals who become an extension of your existing team — matched to your work, managed with you, ready to contribute.',
+      description: 'Vetted professionals working inside your team within weeks.',
       capabilities: [
         'Dedicated technical professionals',
         'Operations and business support',
@@ -60,8 +54,7 @@ export const en = {
     automation: {
       title: 'AI & Business Automation',
       cta: 'Talk about automation',
-      headline: 'Make technology work for your business.',
-      description: 'We find the repetitive work and the bottlenecks, then build automation that solves real business problems — using AI only where it genuinely helps.',
+      description: 'Automate repetitive work. AI only where it pays off.',
       capabilities: [
         'Business process automation',
         'AI-powered workflows',
@@ -93,23 +86,21 @@ export const en = {
     },
   },
   audience: {
-    title: 'Built for businesses ready to move forward.',
-    lead: 'Whether you’re building something new or improving what already exists, we bring the people and expertise to make progress happen.',
+    title: 'Who we work with.',
+    lead: 'From first product to modernising existing systems.',
     items: [
-      { title: 'Startups', body: 'Build your product, establish your technology foundation, and access the right team without unnecessary overhead.' },
-      { title: 'Growing businesses', body: 'Expand your capabilities, streamline operations, and bring experienced professionals into your business.' },
-      { title: 'Established companies', body: 'Modernize systems, improve existing workflows, and introduce automation where it makes sense.' },
+      { title: 'Startups', body: 'Ship your first product without building a full team.' },
+      { title: 'Growing businesses', body: 'Add capacity and streamline operations as you grow.' },
+      { title: 'Established companies', body: 'Modernise systems and automate where it pays off.' },
     ],
   },
-  testimonials: {
-    title: 'Good work speaks for itself.',
-    lead: 'The best partnerships are built on trust, clarity, and consistent execution.',
-    badge: 'Placeholder',
-    name: 'Client name', role: 'Role', company: 'Company',
-    quotes: [
-      'Placeholder. A short, genuine quote about the work, the team, and the outcome goes here.',
-      'Placeholder. Replace with an approved quote on what changed for the client’s business.',
-      'Placeholder. One or two specific sentences about trust, clarity, or execution.',
+  delivery: {
+    title: 'How we deliver.',
+    lead: 'Clear steps. Measured results.',
+    steps: [
+      { title: 'Scope', body: 'Goals, success measures and a written plan.' },
+      { title: 'Execute', body: 'The right people start. You see progress every week.' },
+      { title: 'Measure', body: 'Results reported against the goals we agreed.' },
     ],
   },
   faq: {
@@ -117,17 +108,17 @@ export const en = {
     leadBefore: 'Still have questions? Write to us at ',
     leadAfter: '.',
     items: [
-      { q: 'How is pricing decided?', a: 'Pricing depends on scope, the expertise involved, and how much capacity you need. After a first conversation we share a clear proposal, so you know exactly what you are paying for before any work begins.' },
-      { q: 'How quickly can we get started?', a: 'It depends on the scope. Focused engagements can often begin within a couple of weeks of an initial conversation; larger teams or specialised roles may take longer to set up properly. We will give you a realistic timeline after our first discussion.' },
-      { q: 'Do you work with international clients?', a: 'Yes. We work with businesses around the world through global and distributed teams, with working hours and communication arranged to fit your time zone.' },
-      { q: 'Can we scale up or down later?', a: 'Yes. You can start with one dedicated professional or a small managed team, then adjust capacity as your needs change.' },
+      { q: 'How is pricing decided?', a: 'By scope and capacity. You get a clear proposal before any work begins.' },
+      { q: 'How quickly can we get started?', a: 'Focused work often starts within two weeks. Larger teams take longer; we’ll give you a realistic date.' },
+      { q: 'Do you work with international clients?', a: 'Yes. Our teams work to your time zone.' },
+      { q: 'Can we scale up or down later?', a: 'Yes. Start with one person or a small team and adjust as needs change.' },
     ],
   },
   footer: {
     title: 'Have something worth building?',
     titleAccent: 'Let’s make it happen.',
-    lead: 'Bring us the challenge. We’ll bring the people and expertise to move it forward.',
-    cta: 'Start a Conversation',
+    lead: 'Tell us the goal. We’ll show you how we’d get there.',
+    cta: 'Schedule a Call',
     tagline: 'Global technology partner',
     services: 'Services',
     company: 'Company',
@@ -139,8 +130,8 @@ export const en = {
   },
   booking: {
     titleCal: 'Pick a time that works for you.',
-    titleFallback: 'Let’s start a conversation.',
-    lead: 'Tell us what you’re working on. We’ll reply with next steps and a time to talk.',
+    titleFallback: 'Schedule a call.',
+    lead: 'Email us what you’re working on and we’ll send times to talk.',
     loading: 'Loading calendar…',
     iframeTitle: 'Book a call with yoonic',
   },

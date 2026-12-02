@@ -1,4 +1,4 @@
-import { Globe, Mail, MapPin, Phone } from 'lucide-react'
+import { Globe, Mail, MapPin } from 'lucide-react'
 import { site } from '../config'
 import { useSite } from '../context'
 import { services } from '../data/services'
@@ -92,24 +92,15 @@ export function Footer() {
                     {site.email}
                   </a>
                 </ContactRow>
-                {site.phone && (
-                  <ContactRow icon={Phone}>
-                    <a href={site.phoneHref} dir="ltr" className={linkCls}>
-                      {site.phone}
-                    </a>
-                  </ContactRow>
-                )}
-                {site.address && (
-                  <ContactRow icon={MapPin}>
-                    {site.addressUrl ? (
-                      <a href={site.addressUrl} target="_blank" rel="noopener noreferrer" className={linkCls}>
-                        {site.address}
+                {site.addresses.map((a) => (
+                  <ContactRow key={a.text} icon={MapPin}>
+                    <address className="not-italic">
+                      <a href={a.url} target="_blank" rel="noopener noreferrer" className={linkCls}>
+                        {a.text}
                       </a>
-                    ) : (
-                      <address className="not-italic text-ink">{site.address}</address>
-                    )}
+                    </address>
                   </ContactRow>
-                )}
+                ))}
                 {site.website && (
                   <ContactRow icon={Globe}>
                     <a href={site.website} className={linkCls}>

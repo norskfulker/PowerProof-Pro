@@ -1,4 +1,4 @@
-import { CalendarDays, Mail, Phone } from 'lucide-react'
+import { CalendarDays, Mail } from 'lucide-react'
 import { useState } from 'react'
 import { site } from '../config'
 import type { ServiceId } from '../data/services'
@@ -7,7 +7,7 @@ import { en } from '../i18n/en'
 import { Button } from './Button'
 import { Dialog } from './Dialog'
 
-/** "Let's Talk" — Cal.com scheduling inside the shared dialog, with direct contact as a fallback. */
+/** "Schedule a Call" — Cal.com scheduling inside the shared dialog, with direct contact as a fallback. */
 export function BookingDialog({ open, onClose, serviceId }: { open: boolean; onClose: () => void; serviceId?: ServiceId }) {
   const [loaded, setLoaded] = useState(false)
   const { t } = useI18n()
@@ -63,13 +63,6 @@ export function BookingDialog({ open, onClose, serviceId }: { open: boolean; onC
                 <Mail className="size-4" /> {site.email}
               </span>
             </Button>
-            {site.phone && (
-              <Button size="lg" variant="secondary" href={site.phoneHref}>
-                <span dir="ltr" className="inline-flex items-center gap-2">
-                  <Phone className="size-4" /> {site.phone}
-                </span>
-              </Button>
-            )}
           </div>
         </div>
       )}

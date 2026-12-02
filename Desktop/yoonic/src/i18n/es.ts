@@ -7,7 +7,7 @@ export const es: Dict = {
   nav: {
     primary: 'Principal',
     home: 'yoonic — inicio',
-    talk: 'Hablemos',
+    talk: 'Agendar llamada',
     openMenu: 'Abrir menú',
     closeMenu: 'Cerrar menú',
     language: 'Idioma',
@@ -17,20 +17,16 @@ export const es: Dict = {
   },
   hero: {
     lines: ['Tu negocio', 'necesita expertos.', 'No otra IA.'],
-    lead: 'Reunimos a las personas, la tecnología y la automatización adecuadas para que tu negocio avance más rápido, opere de forma más inteligente y crezca con confianza.',
+    lead: 'Las personas, la tecnología y la automatización adecuadas, medidas por resultados, no por promesas.',
     secondary: 'Ver qué hacemos',
   },
   about: {
     srTitle: 'Sobre yoonic',
-    lead: [
-      'La IA no resuelve por sí sola los problemas de un negocio. Sin comprensión ni experiencia, crea otros mayores.',
-      'Las empresas necesitan personas que sepan lo que hacen, qué herramientas usar y cómo ejecutar con precisión.',
-      'Eso es lo que aporta yoonic.',
-    ],
+    lead: ['La IA por sí sola no resuelve problemas de negocio.', 'La ejecución sí.', 'Definimos, asignamos, entregamos y medimos.'],
     principles: [
-      { title: 'Primero, entender', body: 'Tus objetivos, tus limitaciones y dónde se pierden realmente el tiempo y el dinero, antes de elegir cualquier herramienta.' },
-      { title: 'Las personas adecuadas', body: 'Profesionales con experiencia elegidos para el problema, no un recurso genérico que estaba libre.' },
-      { title: 'Una ejecución visible', body: 'Responsables claros, revisiones periódicas y avances medibles desde la primera semana.' },
+      { title: 'Primero el alcance', body: 'Localizamos dónde se pierden tiempo y dinero.' },
+      { title: 'Expertos a medida', body: 'Personas elegidas para tu problema.' },
+      { title: 'Progreso medible', body: 'Revisiones semanales y resultados visibles desde la primera semana.' },
     ],
   },
   included: 'Qué incluye',
@@ -38,8 +34,7 @@ export const es: Dict = {
     taas: {
       title: 'Tecnología como servicio',
       cta: 'Habla de tu tecnología',
-      headline: 'Tu equipo de tecnología, sin tener que crearlo desde cero.',
-      description: 'Profesionales técnicos con experiencia que construyen, mantienen y escalan tu tecnología, desde el primer lanzamiento hasta el mantenimiento a largo plazo.',
+      description: 'Construye, opera y escala tu producto sin contratar un equipo técnico.',
       capabilities: [
         'Ingeniería de producto y software',
         'Infraestructura cloud y despliegue',
@@ -50,8 +45,7 @@ export const es: Dict = {
     staff: {
       title: 'Contratar personal',
       cta: 'Encuentra a las personas adecuadas',
-      headline: 'Las personas adecuadas. Sin el dolor de cabeza de contratar.',
-      description: 'Profesionales cualificados que se convierten en una extensión de tu equipo: elegidos para tu trabajo, gestionados contigo y listos para aportar.',
+      description: 'Profesionales verificados trabajando en tu equipo en semanas.',
       capabilities: [
         'Profesionales técnicos dedicados',
         'Operaciones y soporte empresarial',
@@ -62,8 +56,7 @@ export const es: Dict = {
     automation: {
       title: 'IA y automatización empresarial',
       cta: 'Habla sobre automatización',
-      headline: 'Haz que la tecnología trabaje para tu negocio.',
-      description: 'Detectamos el trabajo repetitivo y los cuellos de botella, y creamos automatizaciones que resuelven problemas reales, usando IA solo donde de verdad ayuda.',
+      description: 'Automatiza el trabajo repetitivo. IA solo donde compensa.',
       capabilities: [
         'Automatización de procesos',
         'Flujos de trabajo con IA',
@@ -95,23 +88,21 @@ export const es: Dict = {
     },
   },
   audience: {
-    title: 'Para empresas listas para avanzar.',
-    lead: 'Tanto si estás creando algo nuevo como mejorando lo que ya existe, aportamos las personas y la experiencia para que el progreso ocurra.',
+    title: 'Con quién trabajamos.',
+    lead: 'Desde el primer producto hasta modernizar sistemas existentes.',
     items: [
-      { title: 'Startups', body: 'Construye tu producto, establece tu base tecnológica y accede al equipo adecuado sin costes innecesarios.' },
-      { title: 'Empresas en crecimiento', body: 'Amplía tus capacidades, optimiza tus operaciones e incorpora profesionales con experiencia.' },
-      { title: 'Empresas consolidadas', body: 'Moderniza sistemas, mejora los flujos de trabajo existentes e introduce automatización donde tenga sentido.' },
+      { title: 'Startups', body: 'Lanza tu primer producto sin montar un equipo completo.' },
+      { title: 'Empresas en crecimiento', body: 'Suma capacidad y agiliza operaciones mientras creces.' },
+      { title: 'Empresas consolidadas', body: 'Moderniza sistemas y automatiza donde compensa.' },
     ],
   },
-  testimonials: {
-    title: 'El buen trabajo habla por sí solo.',
-    lead: 'Las mejores colaboraciones se basan en la confianza, la claridad y una ejecución constante.',
-    badge: 'Ejemplo',
-    name: 'Nombre del cliente', role: 'Cargo', company: 'Empresa',
-    quotes: [
-      'Ejemplo. Aquí va una cita breve y real sobre el trabajo, el equipo y el resultado.',
-      'Ejemplo. Sustitúyela por una cita aprobada sobre lo que cambió en el negocio del cliente.',
-      'Ejemplo. Una o dos frases concretas sobre confianza, claridad o ejecución.',
+  delivery: {
+    title: 'Cómo entregamos.',
+    lead: 'Pasos claros. Resultados medidos.',
+    steps: [
+      { title: 'Alcance', body: 'Objetivos, métricas de éxito y un plan por escrito.' },
+      { title: 'Ejecución', body: 'Empiezan las personas adecuadas. Ves avances cada semana.' },
+      { title: 'Medición', body: 'Resultados frente a los objetivos acordados.' },
     ],
   },
   faq: {
@@ -119,17 +110,17 @@ export const es: Dict = {
     leadBefore: '¿Tienes más preguntas? Escríbenos a ',
     leadAfter: '.',
     items: [
-      { q: '¿Cómo se decide el precio?', a: 'El precio depende del alcance, la experiencia necesaria y la capacidad que necesites. Tras una primera conversación te enviamos una propuesta clara, para que sepas exactamente qué pagas antes de empezar.' },
-      { q: '¿Cuándo podemos empezar?', a: 'Depende del alcance. Los proyectos acotados suelen comenzar un par de semanas después de la primera conversación; los equipos más grandes o los perfiles especializados pueden tardar más en organizarse bien. Te daremos un plazo realista después de hablar.' },
-      { q: '¿Trabajan con clientes internacionales?', a: 'Sí. Trabajamos con empresas de todo el mundo mediante equipos globales y distribuidos, con horarios y comunicación adaptados a tu zona horaria.' },
-      { q: '¿Podemos ampliar o reducir el equipo más adelante?', a: 'Sí. Puedes empezar con un profesional dedicado o un pequeño equipo gestionado y ajustar la capacidad a medida que cambien tus necesidades.' },
+      { q: '¿Cómo se fija el precio?', a: 'Según el alcance y la capacidad. Recibes una propuesta clara antes de empezar.' },
+      { q: '¿Cuándo podemos empezar?', a: 'Los proyectos acotados suelen arrancar en dos semanas. Los equipos grandes tardan más; te daremos una fecha realista.' },
+      { q: '¿Trabajáis con clientes internacionales?', a: 'Sí. Nuestros equipos se adaptan a tu zona horaria.' },
+      { q: '¿Podemos ampliar o reducir después?', a: 'Sí. Empieza con una persona o un equipo pequeño y ajusta según lo necesites.' },
     ],
   },
   footer: {
     title: '¿Tienes algo que merece la pena construir?',
     titleAccent: 'Hagámoslo realidad.',
-    lead: 'Tráenos el reto. Nosotros ponemos las personas y la experiencia para sacarlo adelante.',
-    cta: 'Empezar una conversación',
+    lead: 'Cuéntanos el objetivo. Te mostraremos cómo llegar.',
+    cta: 'Agendar llamada',
     tagline: 'Socio tecnológico global',
     services: 'Servicios',
     company: 'Empresa',
@@ -141,8 +132,8 @@ export const es: Dict = {
   },
   booking: {
     titleCal: 'Elige el horario que mejor te venga.',
-    titleFallback: 'Empecemos a hablar.',
-    lead: 'Cuéntanos en qué estás trabajando. Te responderemos con los siguientes pasos y un horario para hablar.',
+    titleFallback: 'Agenda una llamada.',
+    lead: 'Escríbenos qué estás construyendo y te enviaremos horarios para hablar.',
     loading: 'Cargando calendario…',
     iframeTitle: 'Reserva una llamada con yoonic',
   },

@@ -7,7 +7,7 @@ export const nl: Dict = {
   nav: {
     primary: 'Hoofdmenu',
     home: 'yoonic — home',
-    talk: 'Laten we praten',
+    talk: 'Plan een gesprek',
     openMenu: 'Menu openen',
     closeMenu: 'Menu sluiten',
     language: 'Taal',
@@ -17,20 +17,16 @@ export const nl: Dict = {
   },
   hero: {
     lines: ['Je bedrijf', 'heeft experts nodig.', 'Niet nog een AI.'],
-    lead: 'Wij brengen de juiste mensen, technologie en automatisering samen, zodat je bedrijf sneller beweegt, slimmer werkt en met vertrouwen groeit.',
+    lead: 'De juiste mensen, technologie en automatisering — gemeten aan resultaten, niet aan beloftes.',
     secondary: 'Bekijk wat we doen',
   },
   about: {
     srTitle: 'Over yoonic',
-    lead: [
-      'AI lost bedrijfsproblemen niet vanzelf op. Zonder inzicht en expertise ontstaan er juist grotere.',
-      'Bedrijven hebben mensen nodig die weten wat ze doen, welke tools ze moeten gebruiken en hoe ze nauwkeurig uitvoeren.',
-      'Dat is wat yoonic brengt.',
-    ],
+    lead: ['AI alleen lost geen bedrijfsproblemen op.', 'Uitvoering wel.', 'Wij bepalen de scope, leveren mensen, bouwen en meten.'],
     principles: [
-      { title: 'Eerst begrijpen', body: 'Je doelen, je beperkingen en waar tijd en geld echt verloren gaan — nog voordat er een tool wordt gekozen.' },
-      { title: 'De juiste mensen', body: 'Ervaren professionals die bij het probleem passen, geen willekeurige kracht die toevallig beschikbaar is.' },
-      { title: 'Zichtbare uitvoering', body: 'Duidelijk eigenaarschap, vaste check-ins en voortgang die je vanaf week één kunt meten.' },
+      { title: 'Eerst de scope', body: 'We zoeken eerst uit waar tijd en geld weglekken.' },
+      { title: 'Passende experts', body: 'Mensen gekozen voor jouw probleem.' },
+      { title: 'Meetbare voortgang', body: 'Wekelijkse check-ins en zichtbare resultaten vanaf week één.' },
     ],
   },
   included: 'Wat je krijgt',
@@ -38,8 +34,7 @@ export const nl: Dict = {
     taas: {
       title: 'Tech as a Service',
       cta: 'Bespreek je technologie',
-      headline: 'Je eigen techteam, zonder er een vanaf nul op te bouwen.',
-      description: 'Ervaren technische professionals die je technologie bouwen, onderhouden en opschalen — van de eerste release tot langdurig beheer.',
+      description: 'Bouw, beheer en schaal je product zonder een techteam aan te nemen.',
       capabilities: [
         'Product- en softwareontwikkeling',
         'Cloudinfrastructuur en deployment',
@@ -50,8 +45,7 @@ export const nl: Dict = {
     staff: {
       title: 'Personeel inhuren',
       cta: 'Vind de juiste mensen',
-      headline: 'De juiste mensen. Zonder wervingsgedoe.',
-      description: 'Gekwalificeerde professionals die een verlengstuk van je team worden — afgestemd op je werk, samen met jou aangestuurd en klaar om bij te dragen.',
+      description: 'Gescreende professionals die binnen weken in je team meewerken.',
       capabilities: [
         'Toegewijde technische professionals',
         'Operationele en zakelijke ondersteuning',
@@ -62,8 +56,7 @@ export const nl: Dict = {
     automation: {
       title: 'AI & bedrijfsautomatisering',
       cta: 'Praat over automatisering',
-      headline: 'Laat technologie voor je bedrijf werken.',
-      description: 'We sporen repetitief werk en knelpunten op en bouwen automatisering die echte bedrijfsproblemen oplost — met AI alleen waar het echt helpt.',
+      description: 'Automatiseer repetitief werk. AI alleen waar het loont.',
       capabilities: [
         'Automatisering van bedrijfsprocessen',
         'AI-gestuurde workflows',
@@ -95,23 +88,21 @@ export const nl: Dict = {
     },
   },
   audience: {
-    title: 'Voor bedrijven die vooruit willen.',
-    lead: 'Of je nu iets nieuws bouwt of verbetert wat er al is: wij brengen de mensen en expertise om vooruitgang te boeken.',
+    title: 'Met wie we werken.',
+    lead: 'Van eerste product tot het moderniseren van bestaande systemen.',
     items: [
-      { title: 'Startups', body: 'Bouw je product, leg je technologische basis en krijg toegang tot het juiste team zonder onnodige overhead.' },
-      { title: 'Groeiende bedrijven', body: 'Breid je capaciteiten uit, stroomlijn je operatie en haal ervaren professionals in huis.' },
-      { title: 'Gevestigde bedrijven', body: 'Moderniseer systemen, verbeter bestaande workflows en voer automatisering in waar dat zinvol is.' },
+      { title: 'Startups', body: 'Lanceer je eerste product zonder een volledig team.' },
+      { title: 'Groeiende bedrijven', body: 'Voeg capaciteit toe en stroomlijn processen terwijl je groeit.' },
+      { title: 'Gevestigde bedrijven', body: 'Moderniseer systemen en automatiseer waar het loont.' },
     ],
   },
-  testimonials: {
-    title: 'Goed werk spreekt voor zich.',
-    lead: 'De beste samenwerkingen zijn gebouwd op vertrouwen, duidelijkheid en consistente uitvoering.',
-    badge: 'Voorbeeld',
-    name: 'Naam klant', role: 'Functie', company: 'Bedrijf',
-    quotes: [
-      'Voorbeeld. Hier komt een korte, echte quote over het werk, het team en het resultaat.',
-      'Voorbeeld. Vervang dit door een goedgekeurde quote over wat er voor het bedrijf van de klant veranderde.',
-      'Voorbeeld. Eén of twee concrete zinnen over vertrouwen, duidelijkheid of uitvoering.',
+  delivery: {
+    title: 'Hoe we leveren.',
+    lead: 'Duidelijke stappen. Gemeten resultaten.',
+    steps: [
+      { title: 'Scope', body: 'Doelen, succescriteria en een schriftelijk plan.' },
+      { title: 'Uitvoeren', body: 'De juiste mensen starten. Je ziet elke week voortgang.' },
+      { title: 'Meten', body: 'Resultaten gerapporteerd tegen de afgesproken doelen.' },
     ],
   },
   faq: {
@@ -119,17 +110,17 @@ export const nl: Dict = {
     leadBefore: 'Nog vragen? Mail ons via ',
     leadAfter: '.',
     items: [
-      { q: 'Hoe wordt de prijs bepaald?', a: 'De prijs hangt af van de scope, de benodigde expertise en hoeveel capaciteit je nodig hebt. Na een eerste gesprek ontvang je een helder voorstel, zodat je precies weet waarvoor je betaalt voordat het werk begint.' },
-      { q: 'Hoe snel kunnen we beginnen?', a: 'Dat hangt af van de scope. Afgebakende opdrachten kunnen vaak binnen een paar weken na een eerste gesprek starten; grotere teams of gespecialiseerde rollen kosten meer tijd om goed op te zetten. Na ons eerste gesprek geven we je een realistische planning.' },
-      { q: 'Werken jullie met internationale klanten?', a: 'Ja. We werken met bedrijven over de hele wereld via wereldwijde en verspreide teams, met werktijden en communicatie afgestemd op jouw tijdzone.' },
-      { q: 'Kunnen we later op- of afschalen?', a: 'Ja. Je kunt beginnen met één toegewijde professional of een klein beheerd team en de capaciteit aanpassen wanneer je behoeften veranderen.' },
+      { q: 'Hoe wordt de prijs bepaald?', a: 'Op basis van scope en capaciteit. Je krijgt een helder voorstel voordat we beginnen.' },
+      { q: 'Hoe snel kunnen we starten?', a: 'Afgebakend werk start vaak binnen twee weken. Grotere teams duren langer; je krijgt een realistische datum.' },
+      { q: 'Werken jullie met internationale klanten?', a: 'Ja. Onze teams werken in jouw tijdzone.' },
+      { q: 'Kunnen we later op- of afschalen?', a: 'Ja. Begin met één persoon of een klein team en schaal mee met je behoefte.' },
     ],
   },
   footer: {
     title: 'Iets dat het bouwen waard is?',
     titleAccent: 'Laten we het waarmaken.',
-    lead: 'Breng ons de uitdaging. Wij brengen de mensen en expertise om die vooruit te helpen.',
-    cta: 'Start een gesprek',
+    lead: 'Vertel ons het doel. Wij laten zien hoe we daar komen.',
+    cta: 'Plan een gesprek',
     tagline: 'Wereldwijde technologiepartner',
     services: 'Diensten',
     company: 'Bedrijf',
@@ -141,8 +132,8 @@ export const nl: Dict = {
   },
   booking: {
     titleCal: 'Kies een moment dat jou uitkomt.',
-    titleFallback: 'Laten we in gesprek gaan.',
-    lead: 'Vertel ons waar je aan werkt. We reageren met de volgende stappen en een moment om te praten.',
+    titleFallback: 'Plan een gesprek.',
+    lead: 'Mail ons waar je aan werkt en we sturen je tijden om te praten.',
     loading: 'Agenda laden…',
     iframeTitle: 'Plan een gesprek met yoonic',
   },

@@ -26,15 +26,16 @@ const socialsAll: { key: SocialKey; label: string; url: string }[] = [
   { key: 'github', label: 'GitHub', url: v(env.VITE_SOCIAL_GITHUB) },
 ]
 
-const phone = v(env.VITE_CONTACT_PHONE)
 const website = v(env.VITE_WEBSITE_URL)
 
 export const site = {
   email: v(env.VITE_CONTACT_EMAIL) || 'connect@yoonic.org',
-  phone,
-  phoneHref: phone ? `tel:${phone.replace(/[^\d+]/g, '')}` : '',
-  address: v(env.VITE_ADDRESS),
-  addressUrl: v(env.VITE_ADDRESS_URL),
+  /** One or more office addresses, separated by `|` in VITE_ADDRESS. Each links to Google Maps. */
+  addresses: v(env.VITE_ADDRESS)
+    .split('|')
+    .map((a) => a.trim())
+    .filter(Boolean)
+    .map((text) => ({ text, url: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(text)}` })),
   website,
   websiteLabel: website.replace(/^https?:\/\//, '').replace(/\/$/, ''),
   calEmbedUrl: calUrl(v(env.VITE_CAL_LINK)),

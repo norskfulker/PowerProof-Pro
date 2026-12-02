@@ -22,18 +22,18 @@ export function ServiceSection({ service, reverse = false, tone = 'light' }: { s
       {/* Narrative */}
       <div className={`lg:col-span-5 ${reverse ? 'lg:order-2' : ''}`}>
         <div className="lg:sticky lg:top-32">
-          <p className={`anim inline-flex items-center gap-2.5 text-[15px] font-medium ${plum ? 'text-white/85' : 'text-plum'}`}>
-            <span className={`grid size-8 place-items-center rounded-[10px] ${plum ? 'bg-white/15' : 'bg-plum-mist'}`}>
-              <ServiceIcon className="size-[17px]" strokeWidth={1.75} />
-            </span>
-            {copy.title}
-          </p>
+          <span
+            aria-hidden
+            className={`anim grid size-11 place-items-center rounded-[13px] ${plum ? 'bg-white/15 text-white/90' : 'bg-plum-mist text-plum'}`}
+          >
+            <ServiceIcon className="size-[21px]" strokeWidth={1.75} />
+          </span>
           <h2
             id={`${service.anchor}-title`}
-            className={`anim mt-5 text-balance text-[clamp(2.25rem,4.6vw,3.9rem)] font-medium leading-[1.02] tracking-[-0.045em] ${plum ? 'text-white' : 'text-ink'}`}
+            className={`anim mt-6 text-balance text-[clamp(2.25rem,4.6vw,3.9rem)] font-medium leading-[1.02] tracking-[-0.045em] ${plum ? 'text-white' : 'text-ink'}`}
             style={{ ['--d' as string]: '80ms' }}
           >
-            {copy.headline}
+            {copy.title}
           </h2>
           <p
             className={`anim mt-6 max-w-[440px] text-[17px] leading-[1.6] ${plum ? 'text-white/75' : 'text-muted'}`}

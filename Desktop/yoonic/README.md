@@ -15,9 +15,9 @@ see `.env.example`. Copy it to `.env`, fill it in, and restart the dev server (o
 
 | Variable | What it controls |
 |---|---|
-| `VITE_CAL_LINK` | Cal.com booking shown on every "Let's Talk" / "Start a Conversation" click. Path (`yoonic/intro`) or full URL. Empty = email/phone fallback. |
-| `VITE_CONTACT_EMAIL`, `VITE_CONTACT_PHONE` | Footer + booking fallback |
-| `VITE_ADDRESS`, `VITE_ADDRESS_URL` | Footer address, optionally linked (e.g. Google Maps) |
+| `VITE_CAL_LINK` | Cal.com booking shown on every "Schedule a Call" click. Path (`yoonic/intro`) or full URL. Empty = email fallback. |
+| `VITE_CONTACT_EMAIL` | Footer + booking fallback |
+| `VITE_ADDRESS` | Footer office addresses, separated by `\|`. Each links to Google Maps automatically. |
 | `VITE_WEBSITE_URL` | Footer website link |
 | `VITE_SOCIAL_*` | LinkedIn, X, Instagram, Facebook, YouTube, GitHub icons — only filled ones show |
 
@@ -38,6 +38,6 @@ On a host like Vercel/Netlify, set the same variables in the project settings.
 
 ## Before launch
 
-- `.env` currently holds **placeholder** phone, address and social links — replace them.
-- **Testimonials are placeholders** (visibly labelled) in `src/data/testimonials.ts` (while marked as placeholders they show translated filler text).
+- `.env` still holds **placeholder** social links and no Cal.com link — fill them in.
+- **Testimonials**: add real, client-approved quotes to `src/data/testimonials.ts`, then mount `<Testimonials />` in `App.tsx`.
 - **Fonts**: confirm the Aeonik licence covers web embedding.
